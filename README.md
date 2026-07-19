@@ -1,17 +1,99 @@
-<h1 align="center">Hi 👋, I'm Ahmed soumri</h1>
-<h3 align="center">Full Stack MERN Developer Eager to Dive Into Blockchain Technology</h3>
+<h1 align="center">Hi, I'm Ahmed Soumri</h1>
 
-- 🌱 I’m currently learning **web3**
+<h3 align="center">
+  Full Stack Developer | SaaS, Web & Mobile Apps | Web3 & Smart Contract Integration
+</h3>
 
-- 📫 How to reach me **ahmedsoumri01@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ahmed-soumri" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahmed-soumri" height="30" width="40" /></a>
+<p align="center">
+  I build modern digital products with React, Next.js, Node.js, React Native, TypeScript, and Web3 technologies.
+  My main focus is full-stack product development, with blockchain as an extra advantage when a solution needs smart contracts, tokenization, traceability, or decentralized workflows.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://ahmedsoumri.com">Portfolio</a> |
+  <a href="https://www.linkedin.com/in/ahmed-soumri/">LinkedIn</a> |
+  <a href="mailto:ahmedsoumri01@gmail.com">Email</a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmedsoumri01&show_icons=true&locale=en&layout=compact" alt="ahmedsoumri01" /></p>
+---
 
+## About Me
+
+- Full Stack Developer based in Tunis, Tunisia.
+- Experienced in building SaaS platforms, dashboards, e-commerce apps, landing pages, APIs, and MVPs.
+- Comfortable working across frontend, backend, database, deployment, and Web3 integration layers.
+- Currently improving my personal brand, portfolio, and SaaS product roadmap.
+- Open to strong opportunities in full-stack development, freelance projects, SaaS products, and Web3-enabled solutions.
+
+## What I Build
+
+- SaaS MVPs and business platforms
+- Web applications and dashboards
+- E-commerce platforms
+- Mobile applications with React Native
+- Restaurant ordering and business workflow tools
+- Web3 integrations, smart contracts, tokenization flows, and blockchain-based traceability
+
+## Tech Stack
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux" alt="Frontend skills" />
+</p>
+
+### Backend and Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase" alt="Backend and database skills" />
+</p>
+
+### Mobile, Web3, and Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=react,solidity,docker,git,github,postman,figma" alt="Mobile, Web3, and tools" />
+</p>
+
+## Featured Projects
+
+### CareerCraft - AI-Powered Career Platform
+AI-powered career platform MVP focused on CV improvement, career guidance, and job-readiness tools.
+
+**Tech:** React, Next.js, Node.js, TypeScript, AI integration  
+**Status:** MVP in progress
+
+### SMR Store - E-commerce Platform
+MERN e-commerce platform with product browsing, cart flows, authentication, and admin-oriented functionality.
+
+**Tech:** React, Node.js, Express, MongoDB
+
+### Yalla Order - Restaurant QR Ordering System
+Smart restaurant QR ordering system that allows customers to browse menus and place orders from their table.
+
+**Tech:** React, Next.js, Node.js, Tailwind CSS
+
+## Current Focus
+
+- Improving my portfolio and public project presentation.
+- Deploying selected MVPs and turning them into real product case studies.
+- Building reusable full-stack boilerplates for faster SaaS and client delivery.
+- Exploring practical AI and Web3 use cases inside useful business products.
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmedsoumri&show_icons=true&theme=default&hide_border=true" alt="Ahmed Soumri GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsoumri&layout=compact&hide_border=true" alt="Ahmed Soumri top languages" />
+</p>
+
+## Contact
+
+- Email: <a href="mailto:ahmedsoumri01@gmail.com">ahmedsoumri01@gmail.com</a>
+- LinkedIn: <a href="https://www.linkedin.com/in/ahmed-soumri/">linkedin.com/in/ahmed-soumri</a>
+- Portfolio: <a href="https://ahmedsoumri.com">ahmedsoumri.com</a>
+
+---
+
+<p align="center">
+  Building useful products one clean release at a time.
+</p>
