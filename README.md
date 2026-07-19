@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ahmedsoumri.com">Portfolio</a> |
+  <a href="https://www.ahmedsoumri.com">Portfolio</a> |
   <a href="https://www.linkedin.com/in/ahmed-soumri/">LinkedIn</a> |
   <a href="mailto:ahmedsoumri01@gmail.com">Email</a>
 </p>
@@ -90,7 +90,7 @@ Smart restaurant QR ordering system that allows customers to browse menus and pl
 
 - Email: <a href="mailto:ahmedsoumri01@gmail.com">ahmedsoumri01@gmail.com</a>
 - LinkedIn: <a href="https://www.linkedin.com/in/ahmed-soumri/">linkedin.com/in/ahmed-soumri</a>
-- Portfolio: <a href="https://ahmedsoumri.com">ahmedsoumri.com</a>
+- Portfolio: <a href="https://www.ahmedsoumri.com">www.ahmedsoumri.com</a>
 
 ---
 
