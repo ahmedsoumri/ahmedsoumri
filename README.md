@@ -1,99 +1,43 @@
-<h1 align="center">Hi, I'm Ahmed Soumri</h1>
+# Ahmed Soumri
 
-<h3 align="center">
-  Full Stack Developer | SaaS, Web & Mobile Apps | Web3 & Smart Contract Integration
-</h3>
+**Full-Stack Software Engineer · React, Next.js, Node.js & TypeScript · MSc Data Science candidate**
 
-<p align="center">
-  I build modern digital products with React, Next.js, Node.js, React Native, TypeScript, and Web3 technologies.
-  My main focus is full-stack product development, with blockchain as an extra advantage when a solution needs smart contracts, tokenization, traceability, or decentralized workflows.
-</p>
+Based in Tunisia | Open to full-stack software engineering roles, remote work and relocation.
 
-<p align="center">
-  <a href="https://www.ahmedsoumri.com">Portfolio</a> |
-  <a href="https://www.linkedin.com/in/ahmed-soumri/">LinkedIn</a> |
-  <a href="mailto:ahmedsoumri01@gmail.com">Email</a>
-</p>
+[Portfolio](https://www.ahmedsoumri.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-soumri/) · [Email](mailto:ahmedsoumri01@gmail.com)
 
----
+## About me
 
-## About Me
+I'm a full-stack software engineer with around two years of professional experience building and maintaining production web applications. I work across the frontend, APIs, databases and deployments, with a particular interest in reliable SaaS products and intuitive user experiences.
 
-- Full Stack Developer based in Tunis, Tunisia.
-- Experienced in building SaaS platforms, dashboards, e-commerce apps, landing pages, APIs, and MVPs.
-- Comfortable working across frontend, backend, database, deployment, and Web3 integration layers.
-- Currently improving my personal brand, portfolio, and SaaS product roadmap.
-- Open to strong opportunities in full-stack development, freelance projects, SaaS products, and Web3-enabled solutions.
+- **Professional experience:** developing digital credential issuance and verification workflows, dashboards, role-based applications and production integrations.
+- **Engineering:** React and Next.js interfaces, Node.js APIs, data modeling, authentication, Docker and Linux deployments.
+- **Education:** pursuing a Master's in Data Science and an engineering degree in software engineering.
+- **Current learning:** applying Python, statistics and machine learning to practical data problems.
 
-## What I Build
+## Selected public projects
 
-- SaaS MVPs and business platforms
-- Web applications and dashboards
-- E-commerce platforms
-- Mobile applications with React Native
-- Restaurant ordering and business workflow tools
-- Web3 integrations, smart contracts, tokenization flows, and blockchain-based traceability
+| Project | What it demonstrates | Technology |
+| :-- | :-- | :-- |
+| [Personal portfolio](https://github.com/ahmedsoumri/ahmed-soumri-portfolio) | Multilingual portfolio, reusable project pages and responsive design | Next.js, TypeScript, Tailwind CSS |
+| [YallaOrder](https://github.com/ahmedsoumri/yallaOrder) | QR restaurant ordering, mobile experiences and multi-role workflows | Expo, React Native, TypeScript, Express, Prisma |
+| [Helpdesk ticket management](https://github.com/ahmedsoumri/helpdesk-ticket-management) | Ticket lifecycle, administration and reporting interface prototype | React, Node.js, Express, MySQL |
+| [SMR e-commerce](https://github.com/ahmedsoumri/smr-ecommerce) | Early storefront and administration prototype | React, Redux, Node.js, MongoDB |
+| [Attendance API](https://github.com/ahmedsoumri/spring-boot-attendance-api) | REST API, JWT authentication and attendance records prototype | Java, Spring Boot, MySQL |
+| [NFT marketplace prototype](https://github.com/ahmedsoumri/nft-marketplace-prototype) | Next.js storefront, wallet connectivity and account management | Next.js, TypeScript, Express, wagmi |
 
-## Tech Stack
+These repositories include personal projects and learning experiments. Professional and client source code remains private.
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux" alt="Frontend skills" />
-</p>
+## Technical toolkit
 
-### Backend and Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase" alt="Backend and database skills" />
-</p>
+| Frontend | Backend & data | Delivery |
+| :-- | :-- | :-- |
+| React, Next.js, TypeScript | Node.js, Express, NestJS | Docker, Git, Linux |
+| Tailwind CSS, JavaScript, Redux | MongoDB, PostgreSQL, MySQL, Prisma | Nginx, CI/CD |
+| React Native, Flutter | REST APIs, Spring Boot, Python | Vercel, Figma |
 
-### Mobile, Web3, and Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=react,solidity,docker,git,github,postman,figma" alt="Mobile, Web3, and tools" />
-</p>
+## Let's connect
 
-## Featured Projects
+I'm interested in solving real product problems, working with experienced teams and building software that is maintainable beyond its first release.
 
-### CareerCraft - AI-Powered Career Platform
-AI-powered career platform MVP focused on CV improvement, career guidance, and job-readiness tools.
-
-**Tech:** React, Next.js, Node.js, TypeScript, AI integration  
-**Status:** MVP in progress
-
-### SMR Store - E-commerce Platform
-MERN e-commerce platform with product browsing, cart flows, authentication, and admin-oriented functionality.
-
-**Tech:** React, Node.js, Express, MongoDB
-
-### Yalla Order - Restaurant QR Ordering System
-Smart restaurant QR ordering system that allows customers to browse menus and place orders from their table.
-
-**Tech:** React, Next.js, Node.js, Tailwind CSS
-
-## Current Focus
-
-- Improving my portfolio and public project presentation.
-- Deploying selected MVPs and turning them into real product case studies.
-- Building reusable full-stack boilerplates for faster SaaS and client delivery.
-- Exploring practical AI and Web3 use cases inside useful business products.
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmedsoumri&show_icons=true&theme=default&hide_border=true" alt="Ahmed Soumri GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsoumri&layout=compact&hide_border=true" alt="Ahmed Soumri top languages" />
-</p>
-
-## Contact
-
-- Email: <a href="mailto:ahmedsoumri01@gmail.com">ahmedsoumri01@gmail.com</a>
-- LinkedIn: <a href="https://www.linkedin.com/in/ahmed-soumri/">linkedin.com/in/ahmed-soumri</a>
-- Portfolio: <a href="https://www.ahmedsoumri.com">www.ahmedsoumri.com</a>
-
----
-
-<p align="center">
-  Building useful products one clean release at a time.
-</p>
+[See my portfolio](https://www.ahmedsoumri.com) · [Connect on LinkedIn](https://www.linkedin.com/in/ahmed-soumri/)
